@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TasteHub Restaurant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+    }
+    header {
+      background-color: #d35400;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #e67e22;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      background: url("https://images.unsplash.com/photo-1600891963935-c6e29e8d12f5") no-repeat center center/cover;
+      height: 400px;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 40px;
+      font-weight: bold;
+      text-shadow: 2px 2px 4px #000;
+    }
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+    .menu {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .dish {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 200px;
+    }
+    .dish img {
+      width: 100%;
+      border-radius: 10px;
+    }
+    footer {
+      background: #d35400;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TasteHub Restaurant</h1>
+    <p>Delicious Food, Great Atmosphere</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="hero">
+    Welcome to TasteHub
+  </div>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At TasteHub, we serve fresh and delicious food prepared with love. Enjoy a cozy atmosphere and great service every time you visit.</p>
+  </section>
+
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu">
+      <div class="dish">
+        <img src="https://images.unsplash.com/photo-1601924576009-6e21fbbd5ec0" alt="Pizza">
+        <h3>Cheese Pizza</h3>
+        <p>$12.99</p>
+      </div>
+      <div class="dish">
+        <img src="https://images.unsplash.com/photo-1605478276432-d8959f8f51a2" alt="Burger">
+        <h3>Beef Burger</h3>
+        <p>$9.99</p>
+      </div>
+      <div class="dish">
+        <img src="https://images.unsplash.com/photo-1589302168068-964664d93dc0" alt="Pasta">
+        <h3>Italian Pasta</h3>
+        <p>$11.49</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 123 Main Street, Your City</p>
+    <p>📞 (123) 456-7890</p>
+    <p>✉️ info@tastehub.com</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TasteHub Restaurant. All rights reserved.</p>
+  </footer>
+</body>
+</html>
